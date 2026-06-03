@@ -3,9 +3,9 @@
 part of "package:core/core.dart";
 
 class TextStyl {
-  static Typography heading(BuildContext context) {
-    TextStyle? base = Theme.of(context).textTheme.displayMedium;
-    return Typography(
+  static TypographySizeXsSmMdLgXl heading(BuildContext context) {
+    final TextStyle? base = Theme.of(context).textTheme.displayMedium;
+    return TypographySizeXsSmMdLgXl(
       xs: TypographyWeight(
         regular: base?.copyWith(
           fontSize: 18.0,
@@ -119,9 +119,9 @@ class TextStyl {
     );
   }
 
-  static Typography body(BuildContext context) {
-    TextStyle? base = Theme.of(context).textTheme.bodyMedium;
-    return Typography(
+  static TypographySizeXsSmMdLgXl body(BuildContext context) {
+    final TextStyle? base = Theme.of(context).textTheme.bodyMedium;
+    return TypographySizeXsSmMdLgXl(
       xs: TypographyWeight(
         regular: base?.copyWith(
           fontSize: 12.0,
@@ -235,9 +235,9 @@ class TextStyl {
     );
   }
 
-  static Typography caption(BuildContext context) {
-    TextStyle? base = Theme.of(context).textTheme.labelMedium;
-    return Typography(
+  static TypographySizeXsSmMdLgXl caption(BuildContext context) {
+    final TextStyle? base = Theme.of(context).textTheme.labelMedium;
+    return TypographySizeXsSmMdLgXl(
       xs: TypographyWeight(
         regular: base?.copyWith(
           fontSize: 10.0,
@@ -351,9 +351,9 @@ class TextStyl {
     );
   }
 
-  static Typography label(BuildContext context) {
-    TextStyle? base = Theme.of(context).textTheme.labelMedium;
-    return Typography(
+  static TypographySizeXsSmMdLgXl label(BuildContext context) {
+    final TextStyle? base = Theme.of(context).textTheme.labelMedium;
+    return TypographySizeXsSmMdLgXl(
       xs: TypographyWeight(
         regular: base?.copyWith(
           fontSize: 10.0,
@@ -468,14 +468,14 @@ class TextStyl {
   }
 }
 
-class Typography {
+class TypographySizeXsSmMdLgXl {
   final TypographyWeight xs;
   final TypographyWeight sm;
   final TypographyWeight md;
   final TypographyWeight lg;
   final TypographyWeight xl;
 
-  Typography({
+  TypographySizeXsSmMdLgXl({
     required this.xs,
     required this.sm,
     required this.md,

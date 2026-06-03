@@ -8,9 +8,6 @@ const double _base = 16;
 /// Returns Base Value (double): 16.0
 const double kSpacer = _base;
 
-/// Returns (double): 2.0
-const double kSpacer0Dot5 = _base * 0.125;
-
 /// Returns (double): 4.0
 const double kSpacer1 = _base * 0.25;
 

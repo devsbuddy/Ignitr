@@ -26,7 +26,8 @@ class SplashPage extends StatelessWidget {
             const Spacer(),
             Padding(
               padding: const EdgeInsets.only(bottom: kSpacer8),
-              child: LoadingIcon(height: kSpacer, color: AppColors.accent(context)),
+              child: LoadingIcon(
+                  height: kSpacer, color: AppColors.accent(context)),
             ),
           ],
         ),
