@@ -1,0 +1,12 @@
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    avoid_print: ignore
+  exclude:
+    - template
+
+linter:
+  rules:
+    - prefer_relative_imports
+    - prefer_double_quotes
