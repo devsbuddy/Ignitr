@@ -69,7 +69,7 @@ export default defineConfig({
     nav: [
       {
         text: "Home",
-        link: process.env.PAGES_SITE_URL || "https://ignitr.devsbuddy.com",
+        link: "https://ignitr.devsbuddy.io",
       },
       {
         text: "Docs",
