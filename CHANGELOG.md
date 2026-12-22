@@ -2,7 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
-## v0.2.0 _(February 9th, 2026)_
+## v0.2.1 _(June 4th, 2026)_
+
+- Added versions option
+- Minor fixes
+- Documentation updated in README
+
+## v0.2.0 _(June 3rd, 2026)_
 
 - Restructured the Ignitr
 - Updated how the commands works

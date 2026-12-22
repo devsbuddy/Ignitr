@@ -1,3 +1,5 @@
+![Ignitr CLI](./banner/ignitr-banner.png)
+
 # Ignitr CLI
 
 Ignitr CLI is a command line interface (CLI) tool that helps you get started with Ignitr projects, a powerful and flexible Flutter project generator. With Ignitr CLI, you can easily create new Flutter projects, generate modules.
@@ -40,8 +42,6 @@ _NOTE: Please make sure to use the module name as `singular` name_
 ignitr make:module blog
 ```
 
-_NOTE: Make sure to use the module names as singular name_
-
 This will generate all the files required for a `Module`
 
 #### Generated Files
@@ -79,11 +79,6 @@ This will generate the new view/page (`comment_page.dart`) along with it's contr
 │   └── 📄 blog_page.dart
 │   └── 📄 comment_page.dart
 ```
-
-### Upcoming features
-
-- **Stack Selection**: You can select the stack you want to use, such as GetX, Bloc or any other stack.
-- **Tailwind**: The project will include Tailwind CSS inspired styling library for styling, providing a modern, responsive and unique look and feel to your application.
 
 ### Further Documentation
 

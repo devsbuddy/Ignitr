@@ -29,7 +29,7 @@ class BaseGenerator {
     nameReplacements = {
       "com.devsbuddy.ignitr_template": "${commandInfo.organization}.${commandInfo.projectSnake}",
       "ignitr_template": commandInfo.projectSnake,
-      "Ignitr": commandInfo.projectTitle,
+      // "Ignitr": commandInfo.projectTitle,
     };
   }
 
