@@ -1,10 +1,10 @@
-import "package:flutter/material.dart";
+import "package:ignitr_core/material.dart";
 import "package:ignitr_template/app/modules/splash/splash.dart";
 import "package:ignitr_template/app/shared/shared.dart";
 import "package:ignitr_template/config.dart";
 import "package:get/get.dart";
 
-import "package:core/core.dart";
+import "package:ignitr_core/ignitr_core.dart";
 import "routes/router.dart";
 
 void main() async {

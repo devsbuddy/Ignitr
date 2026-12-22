@@ -25,3 +25,7 @@ formatter:
 analyzer:
   errors:
     library_private_types_in_public_api: ignore
+  exclude:
+    - build/**
+    - android/**
+    - ios/**

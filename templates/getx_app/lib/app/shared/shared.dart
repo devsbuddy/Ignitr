@@ -1,9 +1,9 @@
-import "package:flutter/material.dart";
+import "package:ignitr_core/material.dart";
 import "package:flutter/services.dart";
 import "package:flutter_svg/flutter_svg.dart";
 import "package:ignitr_template/app/models/models.dart";
 import "package:ignitr_template/config.dart";
-import "package:core/core.dart";
+import "package:ignitr_core/ignitr_core.dart";
 import "package:get/get.dart";
 
 part "controllers/app_controller.dart";

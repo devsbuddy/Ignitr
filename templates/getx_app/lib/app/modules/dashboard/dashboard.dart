@@ -1,7 +1,7 @@
-import "package:flutter/material.dart";
+import "package:ignitr_core/material.dart";
 import "package:ignitr_template/app/modules/modules.dart";
 import "package:ignitr_template/app/shared/shared.dart";
-import "package:core/core.dart";
+import "package:ignitr_core/ignitr_core.dart";
 import "package:get/get.dart";
 
 part "controllers/dashboard_controller.dart";

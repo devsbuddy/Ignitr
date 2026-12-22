@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Ignitr Starter",
+      "type": "dart",
+      "request": "launch",
+      "cwd": "${workspaceFolder}/templates/getx_app",
+      "program": "${workspaceFolder}/templates/getx_app/lib/main.dart"
+    }
+  ]
+}

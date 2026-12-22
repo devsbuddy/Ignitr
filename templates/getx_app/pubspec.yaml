@@ -3,21 +3,23 @@ description: A flutter's mini framework to kickstart flutter projects with ease.
 
 publish_to: "none"
 
+resolution: workspace
+
 version: 0.1.1+1
 
 environment:
-  sdk: ^3.6.0
+  sdk: ^3.13.2
+  flutter: ">=3.47.0"
 
 dependencies:
-  core:
-    path: core
+  ignitr_core: ^0.1.0
   flutter:
     sdk: flutter
 
-  get: ^4.6.6
-  feather_icons: ^1.2.0
-  flutter_svg: ^2.0.17
-  google_fonts: ^8.0.2
+  get: ^4.7.3
+  feather_icons: ^1.2.1
+  flutter_svg: ^2.5.1
+  google_fonts: ^8.2.1
   yaml: ^3.1.3
 
 dev_dependencies:
@@ -27,11 +29,10 @@ dev_dependencies:
   flutter_test:
     sdk: flutter
 
-# Launcher Icon Configs
-flutter_icons:
-  android: "launcher_icon"
+flutter_launcher_icons:
+  android: true
   ios: true
-  image_path: "assets/icon/icon.png"
+  image_path: "assets/images/logo.png"
 
 flutter:
   uses-material-design: true

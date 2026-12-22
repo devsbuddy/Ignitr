@@ -1,4 +1,4 @@
-import "package:flutter/material.dart";
+import "package:ignitr_core/material.dart";
 import "package:ignitr_template/app/modules/modules.dart";
 import "package:ignitr_template/app/models/models.dart";
 import "package:ignitr_template/app/shared/shared.dart";
