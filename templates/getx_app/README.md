@@ -42,4 +42,4 @@ Here are some fantastic features you’ll get by default when scaffolding your p
 
 ### Further Documentation
 
-Please refer to the **[Ignitr Documentation](https://ignitr.devsbuddy.com)** for more detailed information and examples on how to use Ignitr.
+Please refer to the **[Ignitr Documentation](https://ignitr.devsbuddy.io)** for more detailed information and examples on how to use Ignitr.

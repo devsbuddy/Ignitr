@@ -64,7 +64,7 @@ export default defineConfig({
     ],
     footer: {
       message: "Released under the MIT License.",
-      copyright: `Copyright © 2021 - ${new Date().getFullYear()} All rights reserved by devsbuddy.com`,
+      copyright: `Copyright © 2021 - ${new Date().getFullYear()} All rights reserved by devsbuddy.io`,
     },
     nav: [
       {
