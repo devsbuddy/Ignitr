@@ -11,6 +11,18 @@ export default defineConfig({
     lineNumbers: true,
     defaultHighlightLang: "dart",
   },
+  // locales: {
+  //   "v0.2.x": {
+  //     label: "v0.2.x",
+  //     link: "/v0.2.x",
+  //     dir: "v0.2.x",
+  //   },
+  //   "v0.1.x": {
+  //     label: "v0.1.x",
+  //     link: "/v0.1.x",
+  //     dir: "v0.1.x",
+  //   },
+  // },
   head: [
     [
       "link",
@@ -61,8 +73,20 @@ export default defineConfig({
         text: "Docs",
         link: "/",
       },
+      {
+        text: "v0.2.x",
+        items: [
+          {
+            text: "v0.2.x",
+            link: "/v0.2.x",
+          },
+          {
+            text: "v0.1.x",
+            link: "/v0.1.x",
+          },
+        ],
+      },
     ],
-
     sidebar: [
       {
         text: "Introduction",
