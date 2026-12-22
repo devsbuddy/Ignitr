@@ -5,4 +5,4 @@ title: Introduction - The ultimate solution to build flutter apps with MVC patte
 
 # Introduction v0.2.x
 
-<img src="/public/ignitr-banner.png" />
+![Ignitr banner](/ignitr-banner.png)

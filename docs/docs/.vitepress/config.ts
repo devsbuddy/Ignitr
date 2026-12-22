@@ -1,12 +1,14 @@
 import { defineConfig } from "vitepress";
 
+const base = `${process.env.PAGES_BASE_PATH || ""}/docs/`;
+
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   title: "Ignitr",
   description: "Flutter Ignitr a mini flutter MVC framework",
   cleanUrls: true,
   srcDir: "./src",
-  base: "/docs/",
+  base,
   markdown: {
     lineNumbers: true,
     defaultHighlightLang: "dart",
@@ -29,7 +31,7 @@ export default defineConfig({
       {
         rel: "icon",
         type: "image/x-icon",
-        href: "/images/favicon.png",
+        href: `${base}images/favicon.png`,
       },
     ],
     [
@@ -67,7 +69,7 @@ export default defineConfig({
     nav: [
       {
         text: "Home",
-        link: "https://ignitr.devsbuddy.com",
+        link: process.env.PAGES_SITE_URL || "https://ignitr.devsbuddy.com",
       },
       {
         text: "Docs",
@@ -94,7 +96,7 @@ export default defineConfig({
       },
       {
         text: "Installation",
-        link: "/installation",
+        link: "/v0.2.x/installation",
       },
     ],
   },
