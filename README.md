@@ -1,6 +1,8 @@
+![Ignitr](./banner/ignitr-banner.png)
+
 # Ignitr
 
-Getx template for [Igntir Framework](https://github.com/ignitr-dev/ignitr_cli)
+A mini flutter framework
 
 ## Introduction
 
@@ -28,15 +30,15 @@ ignitr create <project_name>
 
 ## Highlights
 
-Here are some fantastic features you’ll get by default when scaffolding your project with this starter template:
+Here are some fantastic features you’ll get by default when scaffolding your project with `Ignitr`:
 
 - **MVC Pattern**: The project follows the `MVC` pattern, which separates logic, UI, and models for better manageability.
-- **Modular Structure**: The modular structure allows developers to reuse modules across different projects, offering greater flexibility and scalability.
-- **Module/File Generator**: A simple generator command has been added, enabling you to generate any module or file within a module with a single command.
+- **Modular Structure**: The modular structure allows developers to re-use modules across different projects, offering greater flexibility and scalability.
+- **CLI**: There is a CLI support so you can just run a command and the CLI will do most of the work.
 - **Stores**: Ignitr comes with build in shared store system, it contains:
   - **Reactive Store**: This is the shared reactive state that can be be used anywhere within the application, it will be lost when the app is closed.
   - **Persistent Store**: This is the persistent shared store value it will be persisted even the app is closed and re-launched again, it will only destroy when the app is uninstalled.
-  - **File Store**: Coming Soon
+  - **File Store**: **Coming Soon**: This will use the json files to store the reactive data.
 
 ### Further Documentation
 
