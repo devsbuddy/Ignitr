@@ -6,7 +6,7 @@ homepage: https://github.com/ignitr-dev/ignitr_cli
 resolution: workspace
 
 environment:
-  sdk: ^3.13.2
+  sdk: ^3.10.0
   flutter: ">=3.47.0"
 
 dependencies:

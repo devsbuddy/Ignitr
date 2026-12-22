@@ -15,14 +15,10 @@ class SplashController extends AppController {
   }
 
   Future<void> redirectUser() async {
-    if (Config.authRequired) {
-      if (auth.check()) {
-        await 5.delay(() => Get.offAllNamed("/dashboard"));
-      } else {
-        await 5.delay(() => Get.offAllNamed(AuthRouter.login));
-      }
+    if (Config.authRequired && !auth.check()) {
+      await 5.delay(() => Get.offAllNamed(AuthRouter.login));
     } else {
-      await 5.delay(() => Get.offAllNamed("/dashboard"));
+      await 5.delay(() => Get.offAllNamed(DashboardRouter.index));
     }
   }
 }

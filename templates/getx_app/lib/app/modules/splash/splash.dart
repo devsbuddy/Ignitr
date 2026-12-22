@@ -1,5 +1,5 @@
 import "package:ignitr_core/material.dart";
-import "package:ignitr_template/app/modules/auth/auth.dart";
+import "package:ignitr_template/app/modules/modules.dart";
 import "package:ignitr_template/app/shared/shared.dart";
 import "package:ignitr_template/config.dart";
 import "package:ignitr_core/ignitr_core.dart";
